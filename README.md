@@ -24,7 +24,7 @@ Runs are driven by YAML configuration files (see `configs/examples/`), where you
 
 - **Observatory & sky constraints:** Choose your site (such as Paranal Observatory, Gemini North, or Roque de los Muchachos), UTC time window, twilight/Sun altitude limit (`sun_limit_deg`, e.g., `-18.0` deg for astronomical twilight), airmass bounds, and time-grid resolution.
 - **Target & scalar filters:** Set column ranges (`filters`) and cutoffs such as `min_transit_deltarv_kms`.
-- **Archive, cache & overrides:** Query the NASA Exoplanet Archive (`pscomppars`) directly or load/save local cached tables (`NASA_exoplanets_offline.csv`), apply target-specific overrides via `manual_overrides.yaml`, and inspect fallback assumptions (such as default $\omega$ when `pl_orblper` is missing or analytic transit duration calculation when `pl_trandur` is absent).
+- **Archive, cache & overrides:** Query the NASA Exoplanet Archive [2] (`pscomppars`) directly or load/save local cached tables (`NASA_exoplanets_offline.csv`), apply target-specific overrides via `manual_overrides.yaml`, and inspect fallback assumptions (such as default $\omega$ when `pl_orblper` is missing or analytic transit duration calculation when `pl_trandur` is absent).
 - 
 ## Quickstart
 
@@ -82,4 +82,9 @@ Example HAT-P-17 b:
 * **Orbital phase convention:** Orbital phase is defined on $[0.0, 1.0)$ anchored at mid-transit / inferior conjunction (`phase = 0.0` / `1.0`), with secondary eclipse near `0.5` for circular orbits.
 * **`dRV` over the observable window:** Radial velocity span (`delta_rv_kms` / `max_delta_rv_kms`) is evaluated over the *observable* grid points (`vis_mask`) rather than assuming an unobstructed full transit—so twilight or airmass clipping naturally affects the reported $\Delta\mathrm{RV}$.
 * **Reproducibility & caching:** Using a local offline CSV (`use_offline: True`) vs. querying the live NASA Exoplanet Archive (`use_offline: False`), or running `singles` vs. `filter` mode, can yield different candidate sets or values if the archive or cache has been updated.
-- **Archive & Software:** This tool uses data from the NASA Exoplanet Archive and relies on open-source Python packages such as `astropy`, `radvel`, `numpy`, `pandas`, and `matplotlib`.
+
+## References & Acknowledgements
+
+- **[1]** Kempton, E. M.-R., et al. (2018), *A Framework for Prioritizing the TESS Planetary Candidates Most Amenable to Atmospheric Characterization*, PASP, 130, 114402.
+- **[2]** Christiansen, J. L., et al. (2025), *The NASA Exoplanet Archive and Exoplanet Follow-up Observing Program: Data, Tools, and Usage*, PSJ, 6, 186.
+- **Archive & Software:** This tool has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. This tool relies on open-source Python packages such as `astropy` (Astropy Collaboration et al. 2013, 2018, 2022), `radvel` (Fulton et al. 2018), `numpy` (Harris et al. 2020), `pandas` (pandas development team 2020; Wes McKinney 2010), and `matplotlib` (Hunter 2007).
