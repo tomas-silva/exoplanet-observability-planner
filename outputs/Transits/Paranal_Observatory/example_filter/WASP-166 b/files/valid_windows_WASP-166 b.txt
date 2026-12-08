@@ -1,0 +1,7 @@
+[VALID WINDOW] WASP-166 b: 2026-01-04 04:36:49.536 → 2026-01-04 08:12:49.536, duration: 3.60 h, airmass: 1.29 → 1.02, phase: 0.986 → 0.014
+[VALID WINDOW] WASP-166 b: 2026-01-15 02:21:45.865 → 2026-01-15 05:30:13.248, duration: 3.14 h, airmass: 2.00 → 1.05, phase: 0.990 → 0.014
+[VALID WINDOW] WASP-166 b: 2026-01-26 01:39:28.906 → 2026-01-26 02:47:36.960, duration: 1.14 h, airmass: 1.98 → 1.40, phase: 0.005 → 0.014
+[VALID WINDOW] WASP-166 b: 2026-02-11 07:07:42.528 → 2026-02-11 09:05:07.897, duration: 1.96 h, airmass: 1.16 → 1.83, phase: 0.986 → 0.001
+[VALID WINDOW] WASP-166 b: 2026-02-22 04:25:06.240 → 2026-02-22 08:01:06.240, duration: 3.60 h, airmass: 1.00 → 1.63, phase: 0.986 → 0.014
+[VALID WINDOW] WASP-166 b: 2026-03-05 01:42:29.952 → 2026-03-05 05:18:29.952, duration: 3.60 h, airmass: 1.11 → 1.10, phase: 0.986 → 0.014
+[VALID WINDOW] WASP-166 b: 2026-03-16 00:13:49.637 → 2026-03-16 02:35:53.664, duration: 2.37 h, airmass: 1.23 → 1.00, phase: 0.996 → 0.014

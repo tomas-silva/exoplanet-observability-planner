@@ -1,0 +1,49 @@
+observatory:
+  name: "Gemini North"             # Observatory name (e.g., "Gemini North", "Roque de los Muchachos", "Paranal Observatory")
+  timezone: "utc"                  # Timezone used for observer calculations ("utc")
+  sun_limit_deg: -18.0             # Maximum Sun altitude for dark/twilight sky (-18 = astronomical twilight)
+
+time_window:
+  start_utc: "2026-06-01 00:00:00" # Start of search window in UTC ("YYYY-MM-DD HH:MM:SS")
+  end_utc: "2027-06-01 00:00:00"   # End of search window in UTC ("YYYY-MM-DD HH:MM:SS")
+
+observability:
+  mode: "transit"                  # Workflow mode: "transit" or "emission"
+  min_airmass: null                # Optional: target must reach <= min_airmass across the transit window
+  max_airmass: 2.5                 # Optional: airmass must stay <= max_airmass across the entire transit
+  time_grid_steps: 100000          # Number of time steps across time_window for grid searches
+  transit:
+    allow_partial_transits: true   # true = allow transits cut short by Sun/window limits; false = require full transit
+    phase_min: null                # Optional lower orbital phase bound (0.0–1.0); null = disabled
+    phase_max: null                # Optional upper orbital phase bound (0.0–1.0); null = disabled
+    phase_range_min: 0.0           # Minimum orbital phase span required to keep a window
+    min_obs_duration_hours: 1.0    # Minimum transit/window duration in hours (0.0 = no minimum)
+    max_obs_duration_hours: null   # Optional maximum duration cap in hours; null = no cap
+  emission:
+    phase_min: 0.495               # Lower orbital phase bound (0.5 = secondary eclipse / superior conjunction)
+    phase_max: 0.505               # Upper orbital phase bound
+    phase_range_min: 0.0           # Minimum orbital phase span required to keep a window
+    min_obs_duration_hours: 0.0    # Minimum observing window duration in hours; shorter windows discarded
+    max_obs_duration_hours: 15.0   # Maximum window duration in hours; longer windows trimmed around midpoint
+    min_window_deltarv_kms: 5.0    # Minimum planet RV change across window in km/s (used in filter mode)
+
+selection:
+  run_mode: "singles"              # Target selection mode: "singles" or "filter"
+  targets:                         # List of planet names when run_mode is "singles"
+    - "HAT-P-17 b"
+  filters: {}                      # Parameter filters as column: [min_val, max_val] (null = open bound)
+  scalar_filters: {}               # Extra scalar filter thresholds (e.g., min_transit_deltarv_kms)
+
+archive:
+  table: "pscomppars"              # NASA Exoplanet Archive table name
+  use_offline: false               # true = load from offline_csv; false = query NASA Exoplanet Archive
+  save_offline: true               # true = save queried archive table to offline_csv
+  offline_csv: "data/cache/NASA_exoplanets_offline.csv"          # Path to cached exoplanet table CSV
+  overrides_file: "data/manual_overrides.yaml"                   # Path to per-target parameter overrides
+
+output:
+  root_dir: "outputs"              # Base directory where run outputs are written
+  run_name: null                   # Optional base name for auto-generated run naming
+  run_folder_name: "example_eccentric_HAT_P_17_b_partial_transits" # null for automatic naming, or set explicit output subfolder name
+  save_pdfs: false                 # true = also save vector PDF versions of plots
+  png_dpi: 1200                    # Resolution (DPI) for saved PNG figures

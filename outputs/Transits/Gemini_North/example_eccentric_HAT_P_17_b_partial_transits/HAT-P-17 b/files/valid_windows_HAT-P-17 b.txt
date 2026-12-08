@@ -1,0 +1,8 @@
+[VALID WINDOW] HAT-P-17 b: 2026-06-19 11:19:59.347 → 2026-06-19 14:18:30.773, duration: 2.98 h, airmass: 1.30 → 1.02, phase: 0.992 → 0.004
+[VALID WINDOW] HAT-P-17 b: 2026-07-20 11:42:23.731 → 2026-07-20 14:31:16.161, duration: 2.81 h, airmass: 1.02 → 1.21, phase: 0.992 → 0.003
+[VALID WINDOW] HAT-P-17 b: 2026-08-10 06:12:25.931 → 2026-08-10 07:56:58.387, duration: 1.74 h, airmass: 2.13 → 1.30, phase: 0.001 → 0.008
+[VALID WINDOW] HAT-P-17 b: 2026-08-20 12:04:48.115 → 2026-08-20 14:45:38.048, duration: 2.68 h, airmass: 1.14 → 2.23, phase: 0.992 → 0.003
+[VALID WINDOW] HAT-P-17 b: 2026-09-10 05:44:58.836 → 2026-09-10 08:19:22.771, duration: 2.57 h, airmass: 1.34 → 1.02, phase: 0.998 → 0.008
+[VALID WINDOW] HAT-P-17 b: 2026-10-11 05:15:55.241 → 2026-10-11 08:41:47.155, duration: 3.43 h, airmass: 1.08 → 1.15, phase: 0.994 → 0.008
+[VALID WINDOW] HAT-P-17 b: 2026-11-11 05:04:33.139 → 2026-11-11 09:04:11.539, duration: 3.99 h, airmass: 1.02 → 2.01, phase: 0.992 → 0.008
+[VALID WINDOW] HAT-P-17 b: 2026-12-12 05:26:57.523 → 2026-12-12 07:30:47.972, duration: 2.06 h, airmass: 1.30 → 2.48, phase: 0.992 → 0.000

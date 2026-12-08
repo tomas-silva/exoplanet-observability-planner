@@ -1,0 +1,2 @@
+pl_name,observable,n_windows,assumptions_made,fallback_values
+WASP-33 b,True,1,Assumed argument of periastron omega = 0.0 deg (pl_orblper missing) | Assumed systemic RV = 0.0 km/s (st_radv missing),"{""omega_deg"": 0.0, ""sys_rv_kms"": 0.0}"

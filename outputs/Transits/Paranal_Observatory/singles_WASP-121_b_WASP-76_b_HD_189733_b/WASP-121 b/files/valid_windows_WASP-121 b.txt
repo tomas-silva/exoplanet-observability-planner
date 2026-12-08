@@ -1,0 +1,17 @@
+[VALID WINDOW] WASP-121 b: 2025-12-04 05:45:05.936 → 2025-12-04 08:16:01.113, duration: 2.52 h, airmass: 1.07 → 1.08, phase: 0.953 → 0.035
+[VALID WINDOW] WASP-121 b: 2025-12-08 02:03:11.581 → 2025-12-08 04:27:05.586, duration: 2.40 h, airmass: 2.00 → 1.18, phase: 0.969 → 0.047
+[VALID WINDOW] WASP-121 b: 2025-12-13 03:56:20.600 → 2025-12-13 06:50:39.680, duration: 2.91 h, airmass: 1.21 → 1.04, phase: 0.953 → 0.047
+[VALID WINDOW] WASP-121 b: 2025-12-17 01:28:08.540 → 2025-12-17 02:38:20.251, duration: 1.17 h, airmass: 2.00 → 1.45, phase: 0.009 → 0.047
+[VALID WINDOW] WASP-121 b: 2025-12-18 06:19:54.694 → 2025-12-18 08:19:14.601, duration: 1.99 h, airmass: 1.03 → 1.18, phase: 0.953 → 0.018
+[VALID WINDOW] WASP-121 b: 2025-12-22 02:07:35.264 → 2025-12-22 05:01:54.344, duration: 2.91 h, airmass: 1.51 → 1.05, phase: 0.953 → 0.047
+[VALID WINDOW] WASP-121 b: 2025-12-27 04:31:09.358 → 2025-12-27 07:25:28.438, duration: 2.91 h, airmass: 1.06 → 1.14, phase: 0.953 → 0.047
+[VALID WINDOW] WASP-121 b: 2025-12-31 01:02:07.150 → 2025-12-31 03:13:09.009, duration: 2.18 h, airmass: 1.71 → 1.15, phase: 0.976 → 0.047
+[VALID WINDOW] WASP-121 b: 2026-01-01 06:54:43.452 → 2026-01-01 08:27:08.870, duration: 1.54 h, airmass: 1.12 → 1.39, phase: 0.953 → 0.003
+[VALID WINDOW] WASP-121 b: 2026-01-05 02:42:24.022 → 2026-01-05 05:36:43.102, duration: 2.91 h, airmass: 1.17 → 1.05, phase: 0.953 → 0.047
+[VALID WINDOW] WASP-121 b: 2026-01-10 05:05:58.116 → 2026-01-10 08:00:17.196, duration: 2.91 h, airmass: 1.04 → 1.43, phase: 0.953 → 0.047
+[VALID WINDOW] WASP-121 b: 2026-01-14 01:03:00.248 → 2026-01-14 03:47:57.767, duration: 2.75 h, airmass: 1.38 → 1.04, phase: 0.958 → 0.047
+[VALID WINDOW] WASP-121 b: 2026-01-15 07:29:32.210 → 2026-01-15 08:39:43.920, duration: 1.17 h, airmass: 1.38 → 1.84, phase: 0.953 → 0.991
+[VALID WINDOW] WASP-121 b: 2026-01-19 03:17:12.780 → 2026-01-19 06:11:31.860, duration: 2.91 h, airmass: 1.05 → 1.17, phase: 0.953 → 0.047
+[VALID WINDOW] WASP-121 b: 2026-01-23 00:59:32.477 → 2026-01-23 01:59:12.431, duration: 0.99 h, airmass: 1.26 → 1.12, phase: 0.015 → 0.047
+[VALID WINDOW] WASP-121 b: 2026-01-24 05:40:46.874 → 2026-01-24 08:18:43.222, duration: 2.63 h, airmass: 1.15 → 1.99, phase: 0.953 → 0.039
+[VALID WINDOW] WASP-121 b: 2026-01-28 01:28:27.445 → 2026-01-28 04:22:46.525, duration: 2.91 h, airmass: 1.14 → 1.06, phase: 0.953 → 0.047

@@ -1,0 +1,3 @@
+[VALID WINDOW] DMPP-2 b: 2026-01-13 01:03:22.158 → 2026-01-13 03:37:57.932, duration: 2.58 h, airmass: 1.13 → 1.99, phase: 0.981 → 0.001
+[VALID WINDOW] DMPP-2 b: 2026-02-03 00:54:25.935 → 2026-02-03 01:31:32.121, duration: 0.62 h, airmass: 1.37 → 1.58, phase: 0.016 → 0.020
+[VALID WINDOW] DMPP-2 b: 2026-02-08 01:16:43.450 → 2026-02-08 01:55:53.313, duration: 0.65 h, airmass: 1.62 → 1.99, phase: 0.980 → 0.985

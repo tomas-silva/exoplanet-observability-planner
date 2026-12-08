@@ -1,0 +1,18 @@
+# Target-specific manual parameter overrides (used when archive fields are missing or need explicit values)
+st_radv_kms:                       # Systemic radial velocity overrides in km/s keyed by planet name
+  TOI-5800 b: -31.72
+  GJ 3090 b: 16.35
+  HD 207496 b: -11.84
+  TOI-836.01: -26.34
+  TOI-270 d: 26.45
+  TOI-270 c: 26.45
+  TOI-1201 b: 32.37
+  TOI-544 b: 7.90
+  HD 25463 b: 27.912
+
+pl_bmassj:                         # Planet mass overrides in Jupiter masses keyed by planet name
+  HR 858 c: 0.012
+
+pl_trandur_hours: {}               # Optional transit duration overrides in hours keyed by planet name
+
+additional_params: {}              # Optional extra per-target fields (e.g., pl_orblper in deg, or "not known")

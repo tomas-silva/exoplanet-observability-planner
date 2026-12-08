@@ -1,0 +1,8 @@
+pl_name,observable,n_windows,assumptions_made,fallback_values
+WASP-166 b,True,7,Assumed argument of periastron omega = 0.0 deg (pl_orblper missing),"{""omega_deg"": 0.0}"
+HD 96700 b,True,5,Assumed argument of periastron omega = 0.0 deg (pl_orblper missing) | Assumed edge-on inclination i = 90.0 deg (pl_orbincl missing) | Computed analytic transit duration T14 = 4.370 h (Computed T14 = 4.370 h using pl_orbsmax),"{""omega_deg"": 0.0, ""inc_deg"": 90.0, ""transit_duration_hours"": 4.370362725812159}"
+DMPP-2 b,True,3,Assumed edge-on inclination i = 90.0 deg (pl_orbincl missing) | Computed analytic transit duration T14 = 5.119 h (Computed T14 = 5.119 h using pl_orbsmax),"{""inc_deg"": 90.0, ""transit_duration_hours"": 5.118853017426416}"
+HD 109749 b,True,9,Assumed edge-on inclination i = 90.0 deg (pl_orbincl missing) | Computed analytic transit duration T14 = 4.008 h (Computed T14 = 4.008 h using pl_orbsmax),"{""inc_deg"": 90.0, ""transit_duration_hours"": 4.007602244667835}"
+HD 140901 b,True,5,Assumed edge-on inclination i = 90.0 deg (pl_orbincl missing) | Computed analytic transit duration T14 = 2.265 h (Computed T14 = 2.265 h using pl_orbsmax),"{""inc_deg"": 90.0, ""transit_duration_hours"": 2.2646202738542005}"
+HD 103774 b,True,6,Assumed edge-on inclination i = 90.0 deg (pl_orbincl missing) | Computed analytic transit duration T14 = 5.406 h (Computed T14 = 5.406 h using pl_orbsmax),"{""inc_deg"": 90.0, ""transit_duration_hours"": 5.406289131951627}"
+HD 45184 b,True,5,Assumed edge-on inclination i = 90.0 deg (pl_orbincl missing) | Computed analytic transit duration T14 = 3.454 h (Computed T14 = 3.454 h using pl_orbsmax),"{""inc_deg"": 90.0, ""transit_duration_hours"": 3.4542766209211537}"
